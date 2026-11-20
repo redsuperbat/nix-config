@@ -36,6 +36,8 @@
     defaults = {
       CustomUserPreferences = {
         # Disable slack auto updates
+        # Hide the input source (US/SE) indicator that pops up in games
+        NSGlobalDomain.TSMLanguageIndicatorEnabled = false;
         "com.tinyspeck.slackmacgap" = {
           SlackNoAutoUpdates = true;
         };
@@ -47,6 +49,8 @@
             "65".enabled = false;
             # Disable 'Control + Space' for changing locale
             "60".enabled = false;
+            # Disable 'Control + Alt + Space' for next input source
+            "61".enabled = false;
             # Disable '󰘳  + m' for minimizing windows
             "233".enabled = false;
             # Rebind "move focus to next window" to 󰘳  + §
@@ -79,6 +83,7 @@
         NSNavPanelExpandedStateForSaveMode = true;
         PMPrintingExpandedStateForPrint = true;
       };
+      hitoolbox.AppleFnUsageType = "Do Nothing"; # Globe key must not switch layout
       LaunchServices.LSQuarantine = false; # Do not ask when opening downloaded apps
       trackpad = {
         TrackpadRightClick = true;

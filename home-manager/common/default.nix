@@ -73,7 +73,7 @@ in {
       nativeBuildInputs = [makeWrapper];
       postBuild = ''
         wrapProgram $out/bin/claude \
-          --prefix PATH : ${lib.makeBinPath [nodejs]} \
+          --prefix PATH : ${lib.makeBinPath [nodejs_26]} \
           --set CLAUDE_CODE_SHELL ${bash}/bin/bash
       '';
     })

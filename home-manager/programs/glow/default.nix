@@ -178,6 +178,6 @@ in {
   xdg.configFile."glow/kanagawa.json".text = builtins.toJSON style;
   xdg.configFile."glow/glow.yml".text = lib.generators.toYAML {} {
     style = "${configDir}/kanagawa.json";
-    width = 80;
+    width = 175;
   };
 }

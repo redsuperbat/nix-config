@@ -4,6 +4,9 @@
     "type": "command",
     "command": "tmux display-popup -E \"tmux-file-picker --no-at-prefix\""
   },
+  "skillOverrides": {
+    "ship-local": "off"
+  },
   "syncClaudeAiSkills": false,
   "permissions": {
     "defaultMode": "bypassPermissions"
@@ -78,7 +81,7 @@
       }
     }
   },
-  "outputStyle": "Plain Language",
+  "outputStyle": "Concise",
   "feedbackSurveyRate": 0,
   "spinnerTipsEnabled": false,
   "alwaysThinkingEnabled": true,

@@ -7,6 +7,7 @@
   "skillOverrides": {
     "ship-local": "off"
   },
+  "cleanupPeriodDays": 365,
   "syncClaudeAiSkills": false,
   "permissions": {
     "defaultMode": "bypassPermissions"

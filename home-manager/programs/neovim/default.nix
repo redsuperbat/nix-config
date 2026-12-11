@@ -62,7 +62,7 @@
       tree-sitter
       ty # Python LSP
       typescript-language-server # Official ts version
-      typescript-go # Go implementation of typescript
+      typescript # tsc 7, the Go implementation
       vscode-langservers-extracted
       ruby-lsp
       tinymist # typst language server

@@ -1,7 +1,7 @@
 {
   description = "Nix config for my machine";
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 
     workmux = {
       url = "github:raine/workmux";
@@ -59,13 +59,13 @@
 
     home-manager = {
       # Track the release branch matching the stable nixpkgs base above.
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     darwin = {
       # Track the release branch matching the stable nixpkgs base above.
-      url = "github:nix-darwin/nix-darwin/nix-darwin-26.05";
+      url = "github:nix-darwin/nix-darwin/nix-darwin-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

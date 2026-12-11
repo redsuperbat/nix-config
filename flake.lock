@@ -472,11 +472,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796132561,
-        "narHash": "sha256-iiUN9hc5kIS0DxIWnTbgx4SWreV4Qg2XhAe+F2pmPY4=",
+        "lastModified": 1796985051,
+        "narHash": "sha256-/6xIISnKUFEul5DoZGVbcz/monjMeeZVAH3hq97yQj4=",
         "owner": "redsuperbat",
         "repo": "wm-dash",
-        "rev": "6faaeb884c847091d860089b0df2320fe7b1039a",
+        "rev": "cedb9a58b9061d4cd4f92d08632f7467b3be9342",
         "type": "github"
       },
       "original": {

@@ -4,8 +4,8 @@
     settings = {
       promptToReturnFromSubprocess = false;
       git.overrideGpg = true;
-      git.pagers = [
-        {pager = "delta --paging=never";}
+      git.diffRenderers = [
+        {command = "delta --paging=never";}
       ];
     };
   };

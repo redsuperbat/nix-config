@@ -64,13 +64,21 @@ return {
   },
 
   cmd = function(dispatchers, config)
+    -- Prefer the project's tsrs (Rust port), then the project's tsc, then the global tsc
     local cmd = "tsc"
-    if (config or {}).root_dir then
-      local local_cmd = vim.fs.joinpath(config.root_dir, "node_modules/.bin", cmd)
-      if vim.fn.executable(local_cmd) == 1 then
-        cmd = local_cmd
+
+    local root_dir = (config or {}).root_dir
+
+    if root_dir then
+      for _, name in ipairs({ "tsrs", "tsc" }) do
+        local local_cmd = vim.fs.joinpath(root_dir, "node_modules/.bin", name)
+        if vim.fn.executable(local_cmd) == 1 then
+          cmd = local_cmd
+          break
+        end
       end
     end
+
     return vim.lsp.rpc.start({ cmd, "--lsp", "--stdio" }, dispatchers)
   end,
   filetypes = {

@@ -25,6 +25,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Claude Code threads side by side in tmux, run with `ao`.
+    agent-orchestrator = {
+      url = "github:redsuperbat/agent_orchestrator";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # Tinycast launcher (Raycast alternative); not in nixpkgs.
     tinycast = {
       url = "github:redsuperbat/tinycast-flake";
@@ -79,6 +85,7 @@
     rustproof,
     tablezz,
     wm-dash,
+    agent-orchestrator,
     nixpkgs-pinned,
     workmux,
     helium-browser,
@@ -145,7 +152,7 @@
       home-manager.users.${username}.imports = [./home-manager/common platformDir];
       home-manager.extraSpecialArgs = {
         pkgs-pinned = import nixpkgs-pinned nixpkgsOpts;
-        inherit userConfig configDir workspaceDir self homeDir flakeAttr rustproof workmux codex opencode tablezz wm-dash tinycast;
+        inherit userConfig configDir workspaceDir self homeDir flakeAttr rustproof workmux codex opencode tablezz wm-dash agent-orchestrator tinycast;
       };
     };
 

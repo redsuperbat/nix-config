@@ -6,6 +6,7 @@
   codex,
   tablezz,
   wm-dash,
+  agent-orchestrator,
   ...
 }: let
   # Shared programs are imported on every platform. Platform-specific programs
@@ -80,5 +81,6 @@ in {
 
     tablezz.packages.${pkgs.stdenv.hostPlatform.system}.default # postgres table viewer
     wm-dash.packages.${pkgs.stdenv.hostPlatform.system}.default # workmux agent dashboard
+    agent-orchestrator.packages.${pkgs.stdenv.hostPlatform.system}.default # claude code threads in tmux, run with ao
   ];
 }

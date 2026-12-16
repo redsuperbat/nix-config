@@ -9,6 +9,7 @@
   },
   "cleanupPeriodDays": 365,
   "syncClaudeAiSkills": false,
+  "disableAgentView": true,
   "permissions": {
     "defaultMode": "bypassPermissions"
   },

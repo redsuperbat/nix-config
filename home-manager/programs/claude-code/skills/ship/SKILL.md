@@ -1,8 +1,8 @@
 ---
 name: ship
-description: Create a pull request for the current branch, wait for passing CI and an approval, merge it, then remove the worktree with workmux
+description: Create a pull request for the current branch, wait for passing CI and an approval, merge it, then archive the ao thread
 disable-model-invocation: true
-allowed-tools: Bash(gh:*), Bash(git:*), Bash(workmux:*), Bash(until:*)
+allowed-tools: Bash(gh:*), Bash(git:*), Bash(ao thread archive:*), Bash(until:*)
 ---
 
 1. Make sure the worktree is clean (`git status --porcelain`). Stop and ask if there are uncommitted changes.
@@ -17,4 +17,4 @@ allowed-tools: Bash(gh:*), Bash(git:*), Bash(workmux:*), Bash(until:*)
    If the decision becomes `CHANGES_REQUESTED`, stop and report the review.
 7. Re-check that CI is still green and the PR is still approved (new pushes reset both), then merge with `gh pr merge --squash`. Do not pass `--delete-branch`: it tries to check out main, which fails inside a worktree.
 8. Confirm the merge with `gh pr view --json state` (expect `MERGED`).
-9. As the very last step, run `workmux remove -f` from the worktree. This closes this tmux window, so report the PR URL before running it.
+9. As the very last step, run `ao thread archive`. It stops this agent, closes its terminal and removes the worktree, so report the PR URL before running it.

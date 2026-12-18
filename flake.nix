@@ -190,7 +190,7 @@
                 # /Applications path, so screen-sharing permission persists.
                 "helium-browser"
                 "signal"
-                "linear-linear"
+                "linear"
                 "pinta" # Photo editor
                 "slack" # install from here to make slack not owned by root
                 # nixpkgs build pins an LLVM-18 stdenv that fails against the

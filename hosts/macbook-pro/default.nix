@@ -40,6 +40,11 @@
         NSGlobalDomain.TSMLanguageIndicatorEnabled = false;
         "com.tinyspeck.slackmacgap" = {
           SlackNoAutoUpdates = true;
+          # Vim-style history navigation: ctrl+o back, ctrl+i forward
+          NSUserKeyEquivalents = {
+            "Back" = "^o";
+            "Forward" = "^i";
+          };
         };
         "com.apple.symbolichotkeys" = {
           AppleSymbolicHotKeys = {

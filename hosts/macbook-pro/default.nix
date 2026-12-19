@@ -12,6 +12,15 @@
       download-buffer-size = 524288000;
     };
     optimise.automatic = true;
+    gc = {
+      automatic = true;
+      interval = {
+        Weekday = 0;
+        Hour = 3;
+        Minute = 0;
+      };
+      options = "--delete-older-than 14d";
+    };
   };
 
   # User configuration

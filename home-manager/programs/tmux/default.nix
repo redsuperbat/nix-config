@@ -51,6 +51,7 @@
       bind-key C-a send-prefix
       bind e run "tmux capture-pane -e -S - -p -J > /tmp/tmux-edit && tmux new-window 'nvim \"+autocmd TermOpen * normal! G\" \"+terminal tail -f -n +1 /tmp/tmux-edit\"'" # Open entire history of pane in neovim with colors, scrolled to bottom
       bind o popup -h 85% -w 85% -E "tmux-file-picker"                                                                   # Open file picker
+      bind : popup -w 70 -h 16 -b rounded -S "fg=#8aadf4" -E "tmux-command-palette"           # Floating command palette (centred)
       bind s popup -B -h 85% -w 85% -E "tms switch"                                                                         # Switch between sessions
       bind w new-window -n wm-dash "wm-dash"                                                                               # Agent dashboard in a new window, q closes it
       bind F popup -E "tms"                                                                                             # Run tms to add new session
@@ -98,6 +99,11 @@
       set -g status-position top
       set -g status-style "bg=#{@thm_bg}"
       set -g status-justify "left"
+
+      # Command prompt (prefix + :) and messages: catppuccin centres them on a transparent bg, which is hard to read
+      set -g message-style "bg=#{@thm_surface_0},fg=#{@thm_fg},align=left"
+      set -g message-command-style "bg=#{@thm_surface_0},fg=#{@thm_fg},align=left"
+      set -gF prompt-cursor-colour "#{@thm_peach}"
 
       # Pane border look and feel
       setw -g pane-border-status top

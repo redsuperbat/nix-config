@@ -12,5 +12,6 @@
     (writeScriptBin "plan" (builtins.readFile ./bin/plan.fish))
     (writeScriptBin "dbconnect" (builtins.readFile ./bin/dbconnect.fish))
     (writeScriptBin "tmux-file-picker" (builtins.readFile ./bin/tmux-file-picker.bash))
+    (writeScriptBin "tmux-command-palette" (builtins.readFile ./bin/tmux-command-palette.bash))
   ];
 }

@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798637190,
-        "narHash": "sha256-jxzM7JUn7lCxEs7mM0uPBRZ71ET/1SGeWmrZL/U6nh4=",
+        "lastModified": 1798638508,
+        "narHash": "sha256-MytFFsQ4swjVfc3PHJn4DKqpJTi4MoN4BEfnCoiZmYA=",
         "owner": "redsuperbat",
         "repo": "agent_orchestrator",
-        "rev": "2a3aa57b370507bf09d4d6418bf63886e3786a83",
+        "rev": "f90cabd98f89a64301c865b54d4aa36b53168f3f",
         "type": "github"
       },
       "original": {
